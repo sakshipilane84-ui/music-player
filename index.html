@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillwave | Music Player</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+  <header class="masthead"><span class="brand"><span aria-hidden="true">◈</span> Stillwave</span><span>Music player</span></header>
+  <main class="deck">
+    <section class="player" aria-labelledby="title">
+      <div class="art violet" id="art" aria-hidden="true"><div class="disc"></div><span>STILLWAVE</span></div>
+      <div class="track-meta">
+        <div><h1 id="title">After Hours</h1><p id="artist">Stillwave Studio</p></div>
+        <span id="state" class="state">Ready</span>
+      </div>
+      <audio id="audio" preload="metadata"></audio>
+      <div class="timeline">
+        <input id="seek" type="range" min="0" max="0" value="0" step="0.1" aria-label="Playback position" disabled>
+        <div class="time"><span id="elapsed">0:00</span><span id="duration">0:36</span></div>
+      </div>
+      <div class="transport">
+        <button id="previous" type="button" aria-label="Previous track">⏮</button>
+        <button id="play" class="play" type="button" aria-label="Play"><span aria-hidden="true">▶</span></button>
+        <button id="next" type="button" aria-label="Next track">⏭</button>
+      </div>
+      <div class="sound">
+        <button id="mute" type="button" aria-pressed="false">Mute</button>
+        <input id="volume" type="range" min="0" max="1" value="0.75" step="0.01" aria-label="Volume">
+        <span id="volume-value">75%</span>
+      </div>
+      <p id="message" class="message" role="status"></p>
+    </section>
+    <section class="queue" aria-labelledby="queue-title">
+      <div class="queue-head"><div><h2 id="queue-title">Playlist</h2><p id="count"></p></div></div>
+      <ol id="playlist"></ol>
+      <div class="queue-foot"><label class="autoplay"><input checked id="autoplay" type="checkbox"> Autoplay next track</label><p>Playback stops at the end of the playlist.</p></div>
+    </section>
+  </main>
+</body>
+</html>
