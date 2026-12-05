@@ -1,4 +1,4 @@
-# Task 4 — Stillwave Music Player
+Stillwave Music Player
 
 Extract the ZIP and open index.html in a modern browser. To edit the project, open the extracted folder in VS Code.
 
